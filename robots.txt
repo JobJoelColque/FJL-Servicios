@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://fjlservicios.netlify.app/sitemap.xml
